@@ -1,0 +1,23 @@
+body {
+    
+    background: linear-gradient(90deg, #a1c9a7 0%, #d9e7ff 100%);;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+h1 {
+
+    color: rgb(26, 53, 44);
+    text-decoration: solid;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+div {
+
+    width: 750px;
+    height: 500px;
+}
+
+div span {
+    font-size: 25px;
+}
